@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ふわふわニュース</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="date" id="today"></p>
+    <h1>ふわふわニュース</h1>
+    <p class="tagline">AI・テックとGitHubの話題を、ひとつの紙面に。</p>
+  </header>
+
+  <nav class="tabs" aria-label="カテゴリ">
+    <button class="tab active" data-tab="top">トップ</button>
+    <button class="tab" data-tab="ai">AI</button>
+    <button class="tab" data-tab="github">GitHub</button>
+    <button class="tab" data-tab="saved">保存済み</button>
+  </nav>
+
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="見出しを絞り込む" aria-label="見出しを絞り込む">
+    <button id="reload" type="button">更新</button>
+  </div>
+
+  <main>
+    <p id="status" class="status">読み込み中…</p>
+    <section id="hero" class="hero" hidden></section>
+    <section id="list" class="list" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>出典: Hacker News / GitHub の公開API。見出しを押すと元記事へ移動します。</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
